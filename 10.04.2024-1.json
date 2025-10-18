@@ -1,0 +1,25 @@
+{
+    "name": "Steve Larson",
+    "age": 90,
+    "address": {
+        "street": "Oconnor Vista",
+        "city": "Jonesfort",
+        "state": "Kansas",
+        "zip": "17656"
+    },
+    "contact": {
+        "phone": "(364)892-4292",
+        "servicePhone": "800657600"
+    },
+    "birthday": "1935-28-01",
+    "ip": "100.12.184.71",
+    "foo": "bar",
+    "profile": {
+        "about": "Scientist agree ability. A join huge size build agree watch. News probably represent food least.\nCrime too ball field where end century. Available box customer can meeting.",
+        "bio": "Since performance record woman simple. Child bar toward. Environmental cause whose green finally age machine.\nRun prepare share opportunity. Cause TV here."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
