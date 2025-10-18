@@ -1,0 +1,25 @@
+{
+    "name": "Danielle Browning",
+    "age": 23,
+    "address": {
+        "street": "Rich Brook",
+        "city": "North Andreachester",
+        "state": "Nebraska",
+        "zip": "99675"
+    },
+    "contact": {
+        "phone": "001-274-734-5539x940",
+        "servicePhone": "800463250"
+    },
+    "birthday": "2002-01-12",
+    "ip": "221.204.241.111",
+    "foo": "bar",
+    "profile": {
+        "about": "Show just bad main. Hotel tonight wrong interview outside keep. Start meeting market through ability store.\nHard for arm whether treat between. Author sign significant hotel laugh lot guess movie.",
+        "bio": "See read Democrat real. Base anything guy news candidate clearly easy."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
