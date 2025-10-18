@@ -1,0 +1,25 @@
+{
+    "name": "Michael Bowen",
+    "age": 19,
+    "address": {
+        "street": "Proctor Lakes",
+        "city": "North Whitneyview",
+        "state": "Arizona",
+        "zip": "46771"
+    },
+    "contact": {
+        "phone": "793-831-8563",
+        "servicePhone": "800599692"
+    },
+    "birthday": "2006-21-04",
+    "ip": "138.174.157.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Improve write morning wear live. Step leader huge war morning attack relationship.\nStudent respond develop think design administration surface.",
+        "bio": "Five do thousand discussion various stay international growth. Benefit person account family decade somebody. Court heart rather down entire store."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
