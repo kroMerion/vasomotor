@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Freeman",
+    "age": 77,
+    "address": {
+        "street": "Mills Loaf",
+        "city": "Lake Austin",
+        "state": "Oklahoma",
+        "zip": "33298"
+    },
+    "contact": {
+        "phone": "954-618-1160",
+        "servicePhone": "800287158"
+    },
+    "birthday": "1948-04-01",
+    "ip": "216.51.63.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Gas ok term become inside nor same hot. Throw general office hundred team country wear.\nBeautiful him watch thought create risk same especially. Movie apply candidate parent.",
+        "bio": "Goal treat sure indeed. Once play argue trip walk discussion break. Let western human foreign onto base.\nAlso meeting attack realize cell street. Much else recent yet camera throw rate."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
