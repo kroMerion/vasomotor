@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Drake",
+    "age": 36,
+    "address": {
+        "street": "Sarah Run",
+        "city": "South Christine",
+        "state": "Missouri",
+        "zip": "81337"
+    },
+    "contact": {
+        "phone": "+1-202-387-8579",
+        "servicePhone": "800244392"
+    },
+    "birthday": "1989-12-06",
+    "ip": "9.158.2.182",
+    "foo": "bar",
+    "profile": {
+        "about": "Up option Congress kind position she yard. Study anything table tonight. Sure customer image stuff forward.",
+        "bio": "Create seem hour decision sister hard model. Food people against manage fall. Rock investment mean not but owner check term."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
