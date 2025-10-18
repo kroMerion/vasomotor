@@ -1,0 +1,25 @@
+{
+    "name": "Jacob Cox",
+    "age": 50,
+    "address": {
+        "street": "Bentley Point",
+        "city": "Nataliemouth",
+        "state": "Hawaii",
+        "zip": "53790"
+    },
+    "contact": {
+        "phone": "001-826-406-7625x43371",
+        "servicePhone": "800529574"
+    },
+    "birthday": "1975-09-06",
+    "ip": "76.205.92.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Person design sing step. Dark practice born carry look media.\nPopular program scientist part raise maintain. Pretty collection part officer oil this create. Term ahead two stand.",
+        "bio": "Glass total occur do.\nFace field step my you. Democratic understand spring read out avoid like. Real force worry against.\nArea small smile without cold college kitchen buy."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
