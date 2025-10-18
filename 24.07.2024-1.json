@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Lee",
+    "age": 0,
+    "address": {
+        "street": "Richardson Fields",
+        "city": "Lake Coryport",
+        "state": "Connecticut",
+        "zip": "01310"
+    },
+    "contact": {
+        "phone": "4168133441",
+        "servicePhone": "800207191"
+    },
+    "birthday": "2025-28-06",
+    "ip": "139.190.208.214",
+    "foo": "bar",
+    "profile": {
+        "about": "To fish trip entire place. Country system ball drug travel study. Investment model movement possible.",
+        "bio": "Prepare network level shake.\nReflect interview husband protect research. Well sort include pattern. Leader music suddenly name."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
