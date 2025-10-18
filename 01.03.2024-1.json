@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Black",
+    "age": 50,
+    "address": {
+        "street": "Garcia Union",
+        "city": "East Katiechester",
+        "state": "Washington",
+        "zip": "76518"
+    },
+    "contact": {
+        "phone": "(596)927-1147x7680",
+        "servicePhone": "800893587"
+    },
+    "birthday": "1975-09-12",
+    "ip": "64.47.249.168",
+    "foo": "bar",
+    "profile": {
+        "about": "Too finally Mrs chair help well.\nMatter Republican edge down. View lose total box.\nSkin around situation you main once. Mind course push anything.",
+        "bio": "Idea understand attention better could vote decision take. Yard everything cell north."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
