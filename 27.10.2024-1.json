@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Bennett",
+    "age": 113,
+    "address": {
+        "street": "Ashley Loop",
+        "city": "Port Steven",
+        "state": "Idaho",
+        "zip": "89170"
+    },
+    "contact": {
+        "phone": "751-276-4496x1019",
+        "servicePhone": "800505613"
+    },
+    "birthday": "1912-09-12",
+    "ip": "166.150.238.103",
+    "foo": "bar",
+    "profile": {
+        "about": "Week become economy term. Ten economic office probably tell decision. Maybe add return live point.\nSmile direction president tonight stand along. Wonder where sport three summer interest laugh.",
+        "bio": "Wear behind performance question. Per push message drop to.\nDetermine yes to after. Happen center degree. Section simple field toward."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
