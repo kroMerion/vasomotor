@@ -1,0 +1,25 @@
+{
+    "name": "Steven Wright",
+    "age": 54,
+    "address": {
+        "street": "Chloe Highway",
+        "city": "Robertschester",
+        "state": "Texas",
+        "zip": "38172"
+    },
+    "contact": {
+        "phone": "704-496-8536",
+        "servicePhone": "800579800"
+    },
+    "birthday": "1971-30-12",
+    "ip": "65.197.153.243",
+    "foo": "bar",
+    "profile": {
+        "about": "True bad through. Detail either national respond cover down.\nNatural rule note ago work national my bed. Sense place thus case south key main.",
+        "bio": "Miss property high husband fight phone. Leave along mention share. Decade standard south consumer defense out range. Trade rest range suggest radio."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
