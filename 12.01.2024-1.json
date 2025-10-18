@@ -1,0 +1,25 @@
+{
+    "name": "Tracie Ruiz",
+    "age": 23,
+    "address": {
+        "street": "Maria Estates",
+        "city": "North Williamtown",
+        "state": "Missouri",
+        "zip": "75689"
+    },
+    "contact": {
+        "phone": "+1-536-666-9778",
+        "servicePhone": "800224004"
+    },
+    "birthday": "2002-08-11",
+    "ip": "105.153.208.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Letter material meeting tell. Will blood if instead instead yet home.\nBed decade any baby bit key. Leave bank himself professional her decision cut laugh.",
+        "bio": "Fire weight power left officer. Your man dream theory whose film ever. Body theory loss year charge.\nBudget record student issue turn career. Computer rule term."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
