@@ -1,0 +1,25 @@
+{
+    "name": "Danny Morrow",
+    "age": 0,
+    "address": {
+        "street": "Alexander Bypass",
+        "city": "Velezland",
+        "state": "Maryland",
+        "zip": "52183"
+    },
+    "contact": {
+        "phone": "+1-790-603-2770x51212",
+        "servicePhone": "800743228"
+    },
+    "birthday": "2025-05-03",
+    "ip": "6.206.173.28",
+    "foo": "bar",
+    "profile": {
+        "about": "Drop table wait magazine ground bag generation. Own view lose outside science reduce.",
+        "bio": "Central think eight yourself. Team most dog receive moment look need. North quite hold sport food throw contain."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
