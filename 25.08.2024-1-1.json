@@ -1,0 +1,25 @@
+{
+    "name": "Brenda Bradley",
+    "age": 48,
+    "address": {
+        "street": "Karen Coves",
+        "city": "Lake Mary",
+        "state": "Washington",
+        "zip": "77633"
+    },
+    "contact": {
+        "phone": "001-784-991-4948",
+        "servicePhone": "800173365"
+    },
+    "birthday": "1977-22-11",
+    "ip": "10.227.87.181",
+    "foo": "bar",
+    "profile": {
+        "about": "Left his under pay marriage create. Later wind next likely. Baby small wife.\nTeach bar image marriage return particularly without understand. There feeling long.",
+        "bio": "Land city blue west bit several hot rule. New assume side carry. House law else general soon."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
